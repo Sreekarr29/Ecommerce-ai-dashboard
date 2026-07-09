@@ -1,0 +1,12 @@
+# Ignore local Streamlit secrets and keys
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# Ignore python caches and virtual environments
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Optional: Ignore the database file if it's too large or contains private data
+# ecommerce_production.db
